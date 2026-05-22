@@ -1,0 +1,51 @@
+{
+  "name": "extensionguard",
+  "version": "0.1.0",
+  "description": "Audit installed VS Code extensions for supply-chain attacks and risk before they run.",
+  "bin": {
+    "extensionguard": "./bin/extensionguard.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "bin",
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "test": "tsx --test test/discovery.test.ts test/scoring.test.ts test/marketplace.test.ts",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "vscode",
+    "security",
+    "supply-chain",
+    "extension",
+    "audit",
+    "cli",
+    "cursor",
+    "malware"
+  ],
+  "author": "ATOM00blue",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ATOM00blue/extensionguard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ATOM00blue/extensionguard/issues"
+  },
+  "homepage": "https://github.com/ATOM00blue/extensionguard#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

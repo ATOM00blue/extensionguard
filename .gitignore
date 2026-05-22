@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+.idea/
+.vscode/
+extensionguard.lock
+report.json
+report.md
+coverage/
+*.tsbuildinfo
